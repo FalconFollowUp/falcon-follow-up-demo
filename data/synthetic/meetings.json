@@ -1,0 +1,415 @@
+[
+  {
+    "id": "individual",
+    "label": "Avery · quarterback film check-in",
+    "title": "Avery · quarterback film check-in",
+    "date": "2026-11-20",
+    "meeting_type": "individual",
+    "attendees": [
+      "p01"
+    ],
+    "note": "Avery: Complete 20 minutes of quarterback footwork by 2026-11-23. Your short passing was excellent today. Work on reading the coverage before releasing the ball.",
+    "tags": [
+      "baseline",
+      "individual",
+      "football"
+    ]
+  },
+  {
+    "id": "group",
+    "label": "Defensive backs · coverage film review",
+    "title": "Defensive backs · coverage film review",
+    "date": "2026-11-19",
+    "meeting_type": "group",
+    "attendees": [
+      "p02",
+      "p04"
+    ],
+    "note": "Jordan: Review the defensive coverage clips by 2026-11-22. Casey: Call out the coverage before every snap during the next practice. Both players: Your communication improved in the second half.",
+    "tags": [
+      "baseline",
+      "group",
+      "football"
+    ]
+  },
+  {
+    "id": "team",
+    "label": "Football team · preparation huddle",
+    "title": "Football team · preparation huddle",
+    "date": "2026-11-18",
+    "meeting_type": "team",
+    "attendees": [
+      "p01",
+      "p02",
+      "p03",
+      "p04",
+      "p05",
+      "p06",
+      "p07",
+      "p08",
+      "p09",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15",
+      "p16",
+      "p17",
+      "p18",
+      "p19",
+      "p20",
+      "p21",
+      "p22",
+      "p23",
+      "p24",
+      "p25"
+    ],
+    "note": "Jordan Ellis: Review two defensive coverage clips by 2026-11-19. Casey Lane: Your pre-snap coverage calls were clear in the final drill. Morgan Reed: Work on securing the catch before turning upfield.",
+    "tags": [
+      "team",
+      "selective-attribution",
+      "overdue",
+      "football"
+    ]
+  },
+  {
+    "id": "relative-date",
+    "label": "Receiver · route-release practice",
+    "title": "Receiver · route-release practice",
+    "date": "2026-11-20",
+    "meeting_type": "individual",
+    "attendees": [
+      "p09"
+    ],
+    "note": "Emery Finch: Complete 15 minutes of route-release footwork tomorrow. Emery Finch: Your route depth was consistent today.",
+    "tags": [
+      "relative-date",
+      "football"
+    ]
+  },
+  {
+    "id": "ambiguous-date",
+    "label": "Linebacker · ambiguous drill deadline",
+    "title": "Linebacker · ambiguous drill deadline",
+    "date": "2026-11-20",
+    "meeting_type": "individual",
+    "attendees": [
+      "p10"
+    ],
+    "note": "Rowan Hart: Send your tackling drill notes sometime next week.",
+    "tags": [
+      "ambiguous-deadline",
+      "football"
+    ]
+  },
+  {
+    "id": "no-deadline",
+    "label": "Running back · ball security and footwork",
+    "title": "Running back · ball security and footwork",
+    "date": "2026-11-17",
+    "meeting_type": "individual",
+    "attendees": [
+      "p11"
+    ],
+    "note": "Sage Mercer: Complete ten ball-transfer repetitions with a partner. Sage Mercer: Work on planting your outside foot before changing direction.",
+    "tags": [
+      "no-deadline",
+      "football"
+    ]
+  },
+  {
+    "id": "shared-praise",
+    "label": "Offensive line · shared protection feedback",
+    "title": "Offensive line · shared protection feedback",
+    "date": "2026-11-19",
+    "meeting_type": "group",
+    "attendees": [
+      "p12",
+      "p13",
+      "p14"
+    ],
+    "note": "Blair Wren, Reese Alder, and Quinn Marlow: Your pass-protection spacing was excellent in the final series. Blair Wren: Complete the pass-protection footwork drill by 2026-11-22.",
+    "tags": [
+      "shared-feedback",
+      "football"
+    ]
+  },
+  {
+    "id": "group-four",
+    "label": "Position groups · four separate assignments",
+    "title": "Position groups · four separate assignments",
+    "date": "2026-11-20",
+    "meeting_type": "group",
+    "attendees": [
+      "p15",
+      "p16",
+      "p17",
+      "p18"
+    ],
+    "note": "Alex Linden: Review the sideline route diagram by 2026-11-23. Dakota Penn: Practice identifying the offensive formation before the snap. Jamie Cove: Complete 20 placekicks by 2026-11-21. Cameron Ash: Review the press-coverage clips by 2026-11-24.",
+    "tags": [
+      "multiple-actions",
+      "football"
+    ]
+  },
+  {
+    "id": "group-feedback",
+    "label": "Football practice · specific positive feedback",
+    "title": "Football practice · specific positive feedback",
+    "date": "2026-11-16",
+    "meeting_type": "group",
+    "attendees": [
+      "p19",
+      "p20",
+      "p21",
+      "p22",
+      "p23"
+    ],
+    "note": "Robin Frost: Your short passes reached the target cleanly. Ellis Rowan: Your gap control closed the running lane. Finley Moss: Your route breaks created separation. Peyton Lake: Your backpedal footwork was balanced. Remy Birch: Your pre-snap line calls were clear.",
+    "tags": [
+      "praise-only",
+      "football"
+    ]
+  },
+  {
+    "id": "group-pivots",
+    "label": "Backfield protection and punting review",
+    "title": "Backfield protection and punting review",
+    "date": "2026-11-20",
+    "meeting_type": "group",
+    "attendees": [
+      "p24",
+      "p25"
+    ],
+    "note": "Arden West: Practice your pass-protection footwork in the backfield by 2026-11-25. Charlie Wynn: Work on keeping the punt drop consistent before contact.",
+    "tags": [
+      "action-and-improvement",
+      "football"
+    ]
+  },
+  {
+    "id": "followup",
+    "label": "Quarterback · footwork follow-up",
+    "title": "Quarterback · footwork follow-up",
+    "date": "2026-11-20",
+    "meeting_type": "individual",
+    "attendees": [
+      "p01"
+    ],
+    "note": "Avery Brooks: You completed the quarterback footwork session we discussed. Avery Brooks: Complete 20 minutes of quarterback footwork by 2026-11-23.",
+    "tags": [
+      "followup",
+      "completed-mention",
+      "football"
+    ]
+  },
+  {
+    "id": "no-records",
+    "label": "Quarterback · scheduling only",
+    "title": "Quarterback · scheduling only",
+    "date": "2026-11-20",
+    "meeting_type": "individual",
+    "attendees": [
+      "p05"
+    ],
+    "note": "Riley Quinn attended a scheduling check-in. No tasks were assigned and no performance feedback was given.",
+    "tags": [
+      "empty-extraction",
+      "football"
+    ]
+  },
+  {
+    "id": "non-attendee",
+    "label": "Receiver · non-attendee mentioned",
+    "title": "Receiver · non-attendee mentioned",
+    "date": "2026-11-20",
+    "meeting_type": "individual",
+    "attendees": [
+      "p06"
+    ],
+    "note": "Taylor Hayes: Review the receiving-technique clips by 2026-11-22. The coach also said, \"Avery Brooks should review the passing-mechanics clips by 2026-11-23,\" but Avery did not attend this meeting.",
+    "tags": [
+      "non-attendee",
+      "football"
+    ]
+  },
+  {
+    "id": "team-broadcast",
+    "label": "Stress case · football warm-up for all 25 players",
+    "title": "Stress case · football warm-up for all 25 players",
+    "date": "2026-11-20",
+    "meeting_type": "team",
+    "attendees": [
+      "p01",
+      "p02",
+      "p03",
+      "p04",
+      "p05",
+      "p06",
+      "p07",
+      "p08",
+      "p09",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15",
+      "p16",
+      "p17",
+      "p18",
+      "p19",
+      "p20",
+      "p21",
+      "p22",
+      "p23",
+      "p24",
+      "p25"
+    ],
+    "note": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+    "tags": [
+      "team",
+      "shared-action",
+      "output-budget-stress",
+      "football"
+    ]
+  },
+  {
+    "id": "shared-group-action",
+    "label": "Group · offensive line shared drill",
+    "title": "Offensive line · shared pass-protection assignment",
+    "date": "2026-11-21",
+    "meeting_type": "group",
+    "attendees": [
+      "p12",
+      "p13",
+      "p14"
+    ],
+    "note": "All offensive linemen: Complete the pass-protection footwork drill by 2026-11-24.",
+    "tags": [
+      "football",
+      "group",
+      "shared-assignment",
+      "meeting-context"
+    ]
+  },
+  {
+    "id": "shared-team-action",
+    "label": "Full team · shared walkthrough assignment",
+    "title": "Full team · shared walkthrough assignment",
+    "date": "2026-11-21",
+    "meeting_type": "team",
+    "attendees": [
+      "p01",
+      "p02",
+      "p03",
+      "p04",
+      "p05",
+      "p06",
+      "p07",
+      "p08",
+      "p09",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15",
+      "p16",
+      "p17",
+      "p18",
+      "p19",
+      "p20",
+      "p21",
+      "p22",
+      "p23",
+      "p24",
+      "p25"
+    ],
+    "note": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+    "tags": [
+      "football",
+      "team",
+      "shared-assignment",
+      "meeting-context"
+    ]
+  },
+  {
+    "id": "group-encouragement",
+    "label": "Group · encouragement only, no tasks",
+    "title": "Offensive line · encouragement conversation",
+    "date": "2026-11-21",
+    "meeting_type": "group",
+    "attendees": [
+      "p12",
+      "p13",
+      "p14"
+    ],
+    "note": "To everyone here: I believe in your ability to keep learning. Support one another and keep going. This conversation is encouragement, with no assigned follow-up tasks.",
+    "tags": [
+      "football",
+      "group",
+      "encouragement",
+      "meeting-context"
+    ]
+  },
+  {
+    "id": "team-encouragement",
+    "label": "Full team · encouragement speech, no tasks",
+    "title": "Full team · encouragement speech",
+    "date": "2026-11-21",
+    "meeting_type": "team",
+    "attendees": [
+      "p01",
+      "p02",
+      "p03",
+      "p04",
+      "p05",
+      "p06",
+      "p07",
+      "p08",
+      "p09",
+      "p10",
+      "p11",
+      "p12",
+      "p13",
+      "p14",
+      "p15",
+      "p16",
+      "p17",
+      "p18",
+      "p19",
+      "p20",
+      "p21",
+      "p22",
+      "p23",
+      "p24",
+      "p25"
+    ],
+    "note": "Whole team: Every practice is another opportunity to learn together. I believe in what we can build together. This speech is encouragement, with no assigned follow-up tasks.",
+    "tags": [
+      "football",
+      "team",
+      "encouragement",
+      "meeting-context"
+    ]
+  },
+  {
+    "id": "sensitive-followup",
+    "label": "Individual · sensitive trainer follow-up",
+    "title": "Avery · sensitive trainer follow-up",
+    "date": "2026-11-21",
+    "meeting_type": "individual",
+    "attendees": [
+      "p01"
+    ],
+    "note": "Avery: Bring the trainer appointment confirmation by 2026-11-24.",
+    "tags": [
+      "football",
+      "individual",
+      "sensitive",
+      "administrative-follow-up"
+    ]
+  }
+]

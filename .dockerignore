@@ -1,0 +1,26 @@
+# Never send secrets, local databases, uploads or real data into the image.
+.git
+**/.env
+**/.env.*
+backend/.env
+**/aivana.api
+**/*.sqlite3
+**/*.sqlite3-*
+**/*.db
+data/film
+backend_django/falcon_files
+backend_django/staticfiles
+backend/*_files
+sources
+docs
+tests
+**/node_modules
+frontend/dist
+.venv
+venv
+**/__pycache__
+**/.pytest_cache
+# Speaker-grouping models stay out of the image until their licence is decided (docs/diarization-evaluation.md)
+frontend/public/speaker-models
+frontend/public/speaker-models.tmp
+backend_django/demo-sandboxes

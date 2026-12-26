@@ -1,0 +1,46 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+dist/
+build/
+.DS_Store
+.pytest_cache/
+*.egg-info/
+
+# Local credentials and runtime data
+aivana.api
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Organizer participant lists contain real names and contact information.
+sources/*Team_Roster*.pdf
+
+# Note photos and pen drawings saved next to the database
+backend/*_files/
+
+# Uploaded film, drawings and frame captures
+data/film/
+
+# Django version: note photos and pen drawings
+backend_django/falcon_files/
+
+# Browser test output
+frontend/test-results/
+frontend/playwright-report/
+
+# Speaker-grouping runtime and models (scripts/get_speaker_models.py); downloaded, never committed
+frontend/public/speaker-models/
+frontend/public/speaker-models.tmp/
+
+# Online demo: per-visitor database copies (accounts/sandbox.py)
+backend_django/demo-sandboxes/
+
+# Backups made by manage.py backup: they hold the team's data
+backend_django/backups/

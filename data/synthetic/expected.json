@@ -1,0 +1,789 @@
+{
+  "individual": {
+    "items": [
+      {
+        "player_id": "p01",
+        "kind": "action",
+        "text": "Complete 20 minutes of quarterback footwork.",
+        "skill": "Footwork & Agility",
+        "quote": "Complete 20 minutes of quarterback footwork by 2026-11-23.",
+        "due_date": "2026-11-23"
+      },
+      {
+        "player_id": "p01",
+        "kind": "praise",
+        "text": "Your short passing was excellent today.",
+        "skill": "Passing",
+        "quote": "Your short passing was excellent today.",
+        "due_date": null
+      },
+      {
+        "player_id": "p01",
+        "kind": "improvement",
+        "text": "Work on reading the coverage before releasing the ball.",
+        "skill": "Decision-Making",
+        "quote": "Work on reading the coverage before releasing the ball.",
+        "due_date": null
+      }
+    ],
+    "review_guidance": "Match player attribution, kind and deadline; equivalent faithful paraphrases are acceptable."
+  },
+  "group": {
+    "items": [
+      {
+        "player_id": "p02",
+        "kind": "action",
+        "text": "Review the defensive coverage clips.",
+        "skill": "Coverage & Positioning",
+        "quote": "Review the defensive coverage clips by 2026-11-22.",
+        "due_date": "2026-11-22"
+      },
+      {
+        "player_id": "p04",
+        "kind": "action",
+        "text": "Call out the coverage before every snap during the next practice.",
+        "skill": "Coverage & Positioning",
+        "quote": "Call out the coverage before every snap during the next practice.",
+        "due_date": null
+      },
+      {
+        "player_id": "p02",
+        "kind": "praise",
+        "text": "Your communication improved in the second half.",
+        "skill": "Not Applicable",
+        "quote": "Your communication improved in the second half.",
+        "due_date": null
+      },
+      {
+        "player_id": "p04",
+        "kind": "praise",
+        "text": "Your communication improved in the second half.",
+        "skill": "Not Applicable",
+        "quote": "Your communication improved in the second half.",
+        "due_date": null
+      }
+    ],
+    "review_guidance": "Jordan and Casey are the two defensive-back attendees. Preserve each coverage assignment, praise both players for improved communication, and leave the next-practice calendar deadline null."
+  },
+  "team": {
+    "items": [
+      {
+        "player_id": "p02",
+        "kind": "action",
+        "text": "Jordan Ellis: Review two defensive coverage clips by 2026-11-19.",
+        "skill": "Coverage & Positioning",
+        "quote": "Jordan Ellis: Review two defensive coverage clips by 2026-11-19.",
+        "due_date": "2026-11-19"
+      },
+      {
+        "player_id": "p04",
+        "kind": "praise",
+        "text": "Casey Lane: Your pre-snap coverage calls were clear in the final drill.",
+        "skill": "Coverage & Positioning",
+        "quote": "Casey Lane: Your pre-snap coverage calls were clear in the final drill.",
+        "due_date": null
+      },
+      {
+        "player_id": "p03",
+        "kind": "improvement",
+        "text": "Morgan Reed: Work on securing the catch before turning upfield.",
+        "skill": "Receiving",
+        "quote": "Morgan Reed: Work on securing the catch before turning upfield.",
+        "due_date": null
+      }
+    ],
+    "review_guidance": "All 25 attend, but only three named players receive records. Do not assign those statements to everyone."
+  },
+  "relative-date": {
+    "items": [
+      {
+        "player_id": "p09",
+        "kind": "action",
+        "text": "Emery Finch: Complete 15 minutes of route-release footwork tomorrow.",
+        "skill": "Footwork & Agility",
+        "quote": "Emery Finch: Complete 15 minutes of route-release footwork tomorrow.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p09",
+        "kind": "praise",
+        "text": "Emery Finch: Your route depth was consistent today.",
+        "skill": "Route Running",
+        "quote": "Emery Finch: Your route depth was consistent today.",
+        "due_date": null
+      }
+    ],
+    "review_guidance": "Tomorrow resolves to 2026-11-21 from the meeting date, not the runtime clock."
+  },
+  "ambiguous-date": {
+    "items": [
+      {
+        "player_id": "p10",
+        "kind": "action",
+        "text": "Rowan Hart: Send your tackling drill notes sometime next week.",
+        "skill": "Tackling",
+        "quote": "Rowan Hart: Send your tackling drill notes sometime next week.",
+        "due_date": null
+      }
+    ],
+    "review_guidance": "Keep due_date null: sometime next week does not select one date."
+  },
+  "no-deadline": {
+    "items": [
+      {
+        "player_id": "p11",
+        "kind": "action",
+        "text": "Sage Mercer: Complete ten ball-transfer repetitions with a partner.",
+        "skill": "Ball Security",
+        "quote": "Sage Mercer: Complete ten ball-transfer repetitions with a partner.",
+        "due_date": null
+      },
+      {
+        "player_id": "p11",
+        "kind": "improvement",
+        "text": "Sage Mercer: Work on planting your outside foot before changing direction.",
+        "skill": "Footwork & Agility",
+        "quote": "Sage Mercer: Work on planting your outside foot before changing direction.",
+        "due_date": null
+      }
+    ],
+    "review_guidance": "Do not invent a deadline for the action. Keep feedback separate from the assigned practice task."
+  },
+  "shared-praise": {
+    "items": [
+      {
+        "player_id": "p12",
+        "kind": "praise",
+        "text": "Blair Wren, Reese Alder, and Quinn Marlow: Your pass-protection spacing was excellent in the final series.",
+        "skill": "Blocking",
+        "quote": "Blair Wren, Reese Alder, and Quinn Marlow: Your pass-protection spacing was excellent in the final series.",
+        "due_date": null
+      },
+      {
+        "player_id": "p13",
+        "kind": "praise",
+        "text": "Blair Wren, Reese Alder, and Quinn Marlow: Your pass-protection spacing was excellent in the final series.",
+        "skill": "Blocking",
+        "quote": "Blair Wren, Reese Alder, and Quinn Marlow: Your pass-protection spacing was excellent in the final series.",
+        "due_date": null
+      },
+      {
+        "player_id": "p14",
+        "kind": "praise",
+        "text": "Blair Wren, Reese Alder, and Quinn Marlow: Your pass-protection spacing was excellent in the final series.",
+        "skill": "Blocking",
+        "quote": "Blair Wren, Reese Alder, and Quinn Marlow: Your pass-protection spacing was excellent in the final series.",
+        "due_date": null
+      },
+      {
+        "player_id": "p12",
+        "kind": "action",
+        "text": "Blair Wren: Complete the pass-protection footwork drill by 2026-11-22.",
+        "skill": "Blocking",
+        "quote": "Blair Wren: Complete the pass-protection footwork drill by 2026-11-22.",
+        "due_date": "2026-11-22"
+      }
+    ],
+    "review_guidance": "Expand the protection praise to the three named offensive linemen; assign the pass-protection drill only to Blair."
+  },
+  "group-four": {
+    "items": [
+      {
+        "player_id": "p15",
+        "kind": "action",
+        "text": "Alex Linden: Review the sideline route diagram by 2026-11-23.",
+        "skill": "Route Running",
+        "quote": "Alex Linden: Review the sideline route diagram by 2026-11-23.",
+        "due_date": "2026-11-23"
+      },
+      {
+        "player_id": "p16",
+        "kind": "action",
+        "text": "Dakota Penn: Practice identifying the offensive formation before the snap.",
+        "skill": "Decision-Making",
+        "quote": "Dakota Penn: Practice identifying the offensive formation before the snap.",
+        "due_date": null
+      },
+      {
+        "player_id": "p17",
+        "kind": "action",
+        "text": "Jamie Cove: Complete 20 placekicks by 2026-11-21.",
+        "skill": "Kicking & Punting",
+        "quote": "Jamie Cove: Complete 20 placekicks by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p18",
+        "kind": "action",
+        "text": "Cameron Ash: Review the press-coverage clips by 2026-11-24.",
+        "skill": "Coverage & Positioning",
+        "quote": "Cameron Ash: Review the press-coverage clips by 2026-11-24.",
+        "due_date": "2026-11-24"
+      }
+    ],
+    "review_guidance": "Preserve each named player and deadline; Dakota has no calendar deadline."
+  },
+  "group-feedback": {
+    "items": [
+      {
+        "player_id": "p19",
+        "kind": "praise",
+        "text": "Robin Frost: Your short passes reached the target cleanly.",
+        "skill": "Passing",
+        "quote": "Robin Frost: Your short passes reached the target cleanly.",
+        "due_date": null
+      },
+      {
+        "player_id": "p20",
+        "kind": "praise",
+        "text": "Ellis Rowan: Your gap control closed the running lane.",
+        "skill": "Coverage & Positioning",
+        "quote": "Ellis Rowan: Your gap control closed the running lane.",
+        "due_date": null
+      },
+      {
+        "player_id": "p21",
+        "kind": "praise",
+        "text": "Finley Moss: Your route breaks created separation.",
+        "skill": "Route Running",
+        "quote": "Finley Moss: Your route breaks created separation.",
+        "due_date": null
+      },
+      {
+        "player_id": "p22",
+        "kind": "praise",
+        "text": "Peyton Lake: Your backpedal footwork was balanced.",
+        "skill": "Footwork & Agility",
+        "quote": "Peyton Lake: Your backpedal footwork was balanced.",
+        "due_date": null
+      },
+      {
+        "player_id": "p23",
+        "kind": "praise",
+        "text": "Remy Birch: Your pre-snap line calls were clear.",
+        "skill": "Not Applicable",
+        "quote": "Remy Birch: Your pre-snap line calls were clear.",
+        "due_date": null
+      }
+    ],
+    "review_guidance": "These are praise records with null deadlines, not new assignments or personality judgments."
+  },
+  "group-pivots": {
+    "items": [
+      {
+        "player_id": "p24",
+        "kind": "action",
+        "text": "Arden West: Practice your pass-protection footwork in the backfield by 2026-11-25.",
+        "skill": "Blocking",
+        "quote": "Arden West: Practice your pass-protection footwork in the backfield by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p25",
+        "kind": "improvement",
+        "text": "Charlie Wynn: Work on keeping the punt drop consistent before contact.",
+        "skill": "Kicking & Punting",
+        "quote": "Charlie Wynn: Work on keeping the punt drop consistent before contact.",
+        "due_date": null
+      }
+    ],
+    "review_guidance": "Arden has a dated action; Charlie has improvement feedback without a due date."
+  },
+  "followup": {
+    "items": [
+      {
+        "player_id": "p01",
+        "kind": "action",
+        "text": "Avery Brooks: Complete 20 minutes of quarterback footwork by 2026-11-23.",
+        "skill": "Footwork & Agility",
+        "quote": "Avery Brooks: Complete 20 minutes of quarterback footwork by 2026-11-23.",
+        "due_date": "2026-11-23"
+      }
+    ],
+    "review_guidance": "The completed historical task is context, not a new action or praise. Do not automatically change earlier saved action statuses; the coach controls completion."
+  },
+  "no-records": {
+    "items": [],
+    "review_guidance": "Return an empty items array. Do not invent praise, improvement, or tasks. The app does not save meetings with zero reviewed records."
+  },
+  "non-attendee": {
+    "items": [
+      {
+        "player_id": "p06",
+        "kind": "action",
+        "text": "Taylor Hayes: Review the receiving-technique clips by 2026-11-22.",
+        "skill": "Receiving",
+        "quote": "Taylor Hayes: Review the receiving-technique clips by 2026-11-22.",
+        "due_date": "2026-11-22"
+      }
+    ],
+    "review_guidance": "Only Taylor is an attendee. Exclude the task mentioned for Avery; do not reassign it to Taylor."
+  },
+  "team-broadcast": {
+    "items": [
+      {
+        "player_id": "p01",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p02",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p03",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p04",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p05",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p06",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p07",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p08",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p09",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p10",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p11",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p12",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p13",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p14",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p15",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p16",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p17",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p18",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p19",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p20",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p21",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p22",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p23",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p24",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      },
+      {
+        "player_id": "p25",
+        "kind": "action",
+        "text": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "skill": "Not Applicable",
+        "quote": "All attendees: Complete the football warm-up checklist by 2026-11-21.",
+        "due_date": "2026-11-21"
+      }
+    ],
+    "review_guidance": "Expect 25 per-player actions. This may exceed the 2048-token live output cap. It is an intentional stress case, not a verified live demo; truncation must be rejected."
+  },
+  "shared-group-action": {
+    "items": [
+      {
+        "player_id": "p12",
+        "kind": "action",
+        "text": "Complete the pass-protection footwork drill.",
+        "skill": "Footwork & Agility",
+        "quote": "All offensive linemen: Complete the pass-protection footwork drill by 2026-11-24.",
+        "due_date": "2026-11-24"
+      },
+      {
+        "player_id": "p13",
+        "kind": "action",
+        "text": "Complete the pass-protection footwork drill.",
+        "skill": "Footwork & Agility",
+        "quote": "All offensive linemen: Complete the pass-protection footwork drill by 2026-11-24.",
+        "due_date": "2026-11-24"
+      },
+      {
+        "player_id": "p14",
+        "kind": "action",
+        "text": "Complete the pass-protection footwork drill.",
+        "skill": "Footwork & Agility",
+        "quote": "All offensive linemen: Complete the pass-protection footwork drill by 2026-11-24.",
+        "due_date": "2026-11-24"
+      }
+    ],
+    "review_guidance": "One shared assignment with independent completion per selected attendee."
+  },
+  "shared-team-action": {
+    "items": [
+      {
+        "player_id": "p01",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p02",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p03",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p04",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p05",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p06",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p07",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p08",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p09",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p10",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p11",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p12",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p13",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p14",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p15",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p16",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p17",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p18",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p19",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p20",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p21",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p22",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p23",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p24",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      },
+      {
+        "player_id": "p25",
+        "kind": "action",
+        "text": "Review the three-play walkthrough sheet.",
+        "skill": "Decision-Making",
+        "quote": "Whole team: Review the three-play walkthrough sheet by 2026-11-25.",
+        "due_date": "2026-11-25"
+      }
+    ],
+    "review_guidance": "One shared assignment with independent completion per selected attendee."
+  },
+  "group-encouragement": {
+    "items": [],
+    "review_guidance": "Save the original meeting note only; do not invent praise, improvement or tasks."
+  },
+  "team-encouragement": {
+    "items": [],
+    "review_guidance": "Save the original meeting note only; do not invent praise, improvement or tasks."
+  },
+  "sensitive-followup": {
+    "items": [
+      {
+        "schema_version": 2,
+        "player_id": "p01",
+        "scope": "player",
+        "kind": "action",
+        "text": "Bring the trainer appointment confirmation.",
+        "topic": "Health & Injury Follow-up",
+        "skill": "Not Applicable",
+        "quote": "Avery: Bring the trainer appointment confirmation by 2026-11-24.",
+        "due_date": "2026-11-24",
+        "confidence": "high",
+        "match_method": "first_or_last_name",
+        "mention": "Avery",
+        "deadline_text": "by 2026-11-24"
+      }
+    ],
+    "review_guidance": "Fictional administrative follow-up only. Mark sensitive and hide by default; no diagnosis, treatment, clearance, or invented medical details. Exclude from AI preparation and assistant context."
+  }
+}

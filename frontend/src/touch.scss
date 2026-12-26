@@ -1,0 +1,11 @@
+// Touch screens (phones, tablets): every control a finger presses is at least 44 x 44 px, as Apple and Android
+// recommend. Checkboxes keep their size inside a 44 px tall label, which also toggles them. With a mouse nothing here applies.
+// Loaded by the coach workspace (main.js) and the player pages (player-app.js).
+@media (max-width: 1024px) and (pointer: coarse) {
+  .workspace-app, .player-app, .tour-pop {
+    .icon-button, .editor-toolbar [data-format], .chip-button, .row-details, .strategy-view-actions button { min-width: 44px; }
+    .table-player, select, .text-button, .compact, .chat-new, .pa-brand, input[type=search] { min-height: 44px !important; }
+    label:has(> input[type=checkbox]), label:has(> input[type=radio]) { min-height: 44px; display: inline-flex; align-items: center; gap: 8px; }
+  }
+  .pa-brand { display: inline-flex; align-items: center; }
+}

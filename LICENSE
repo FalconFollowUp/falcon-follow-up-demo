@@ -1,0 +1,22 @@
+Falcon Follow-up
+
+Lead Developer and Maintainer: Salma Hasannejad
+Initial Development Contributions: Mohammad Javad Moghaddas Mehr
+
+Copyright © 2026. All rights reserved by the respective copyright holders.
+
+The public demo is free to use. Unauthorized copying, redistribution, or commercial use of the proprietary source
+code is prohibited, except where permitted by applicable law or existing licenses.
+
+Project contact:
+  Email:    salmahasannejad70@gmail.com
+  GitHub:   https://github.com/FlowerSalma
+  LinkedIn: https://linkedin.com/in/salma-hasannejad
+
+Third-party components remain subject to their respective licenses, as documented in THIRD_PARTY_NOTICES.md. These
+are not covered by this notice and keep their own owners:
+- Third-party software: the Python packages in backend_django/requirements*.txt, the development tools in
+  frontend/package.json, and ONNX Runtime Web (MIT), Silero VAD (MIT) and the WeSpeaker CAM++ model (CC BY 4.0),
+  which the build downloads for speaker grouping.
+- The Aivana name and API, which belong to their owner.
+- Materials from the 2026 BGSU ACM/ACM-W Hackathon organizers, which are not included in this repository.
