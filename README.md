@@ -12,6 +12,13 @@ The AI features use the [Aivana](https://aivana.ai) API. **All players, notes an
 > Branches: `public-demo` (this branch) is the Django version described here. The original hackathon submission
 > (FastAPI) is on `main`. See [docs/hackathon.md](docs/hackathon.md).
 
+## Links
+
+- **Coach demo:** <https://falcon-follow-up-demo.onrender.com/coach>
+- **Waiting page** (opens at once, while the demo wakes up): <https://falconfollowup.github.io/falcon-follow-up-waiting-page/>
+
+The demo uses synthetic data only. After a quiet spell it can take about a minute to wake up.
+
 ## The problem
 
 Coaches meet players one-on-one, by position group and as a whole team. Across a season it gets hard to remember who was
