@@ -15,7 +15,7 @@ pytestmark = pytest.mark.django_db(transaction=True)
 
 def signed_in(who):
     c = Client()
-    c.post('/api/auth/login', json.dumps({'email': f'{who}.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
+    c.post('/api/auth/login', json.dumps({'email': f'{who}.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
     return c
 
 
@@ -49,7 +49,7 @@ def test_real_numbers_estimates_private_mode_budget_and_coach_only():
     rows = list(AiUsage.objects.order_by('id'))
     assert [(r.feature, r.input_tokens, r.output_tokens, r.estimated) for r in rows][0] == ('Transcript clean-up', 1200, 80, False)
     assert rows[1].estimated and rows[1].input_tokens > 0 and rows[1].output_tokens > 0  # about 4 characters per token
-    assert rows[0].user.email == 'coach.demo@bgsu.edu'
+    assert rows[0].user.email == 'coach.demo@example.edu'
     stored = json.dumps([[getattr(r, f.name) for f in AiUsage._meta.fields if f.name != 'created_at'] for r in rows], default=str)
     assert 'slant' not in stored and 'jordan' not in stored.lower()  # numbers only, no prompt or player text
     usage = c.get('/api/ai-usage').json()

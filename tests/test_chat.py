@@ -30,7 +30,7 @@ class ChatTests(unittest.TestCase):
 
     def client(self, who):
         c = TestClient(self.app)
-        r = c.post('/api/auth/login', json={'email': f'{who}.demo@bgsu.edu', 'password': DEMO_PASSWORD})
+        r = c.post('/api/auth/login', json={'email': f'{who}.demo@example.edu', 'password': DEMO_PASSWORD})
         self.assertEqual(r.status_code, 200, r.text)
         return c
 

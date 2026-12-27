@@ -14,7 +14,7 @@ pytestmark = pytest.mark.django_db(transaction=True)
 
 def signed_in(who):
     c = Client()
-    assert c.post('/api/auth/login', json.dumps({'email': f'{who}.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json').status_code == 200
+    assert c.post('/api/auth/login', json.dumps({'email': f'{who}.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json').status_code == 200
     return c
 
 

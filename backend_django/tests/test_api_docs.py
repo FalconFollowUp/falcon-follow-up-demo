@@ -45,7 +45,7 @@ def test_the_openapi_description_is_complete():
 
 
 def test_access_labels_match_what_the_server_allows():
-    player, anon = signed_in('jordan.demo@bgsu.edu'), Client()
+    player, anon = signed_in('jordan.demo@example.edu'), Client()
     wrong = []
     for r in routes():
         url, method = sample(r['path']), r['methods'][0].lower()
@@ -63,8 +63,8 @@ def test_access_labels_match_what_the_server_allows():
 
 def test_only_coaches_can_open_the_docs():
     assert Client().get('/api/docs').status_code == 401
-    assert signed_in('jordan.demo@bgsu.edu').get('/api/docs.json').status_code == 403
-    coach = signed_in('coach.demo@bgsu.edu')
+    assert signed_in('jordan.demo@example.edu').get('/api/docs.json').status_code == 403
+    coach = signed_in('coach.demo@example.edu')
     page = coach.get('/api/docs')
     text = page.content.decode()
     assert page.status_code == 200 and "script-src 'self'" in page['Content-Security-Policy'] and '<script' not in text

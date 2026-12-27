@@ -24,7 +24,7 @@ PNG = 'data:image/png;base64,' + base64.b64encode(b'\x89PNG\r\n\x1a\n' + b'\x00\
 
 def coach():
     c = Client()
-    assert c.post('/api/auth/login', json.dumps({'email': 'coach.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json').status_code == 200
+    assert c.post('/api/auth/login', json.dumps({'email': 'coach.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json').status_code == 200
     return c
 
 
@@ -176,7 +176,7 @@ def test_notes_routes_are_coach_only_and_encrypted():
             title, body = cur.fetchone()
         assert 'SECRET' not in title and 'SECRET' not in body
     jordan = Client()
-    jordan.post('/api/auth/login', json.dumps({'email': 'jordan.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
+    jordan.post('/api/auth/login', json.dumps({'email': 'jordan.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
     for path in ('/api/notes', f"/api/notes/{made.json()['id']}", '/api/folders', '/api/settings', '/api/notifications', '/api/players/status'):
         assert jordan.get(path).status_code == 403, path
 

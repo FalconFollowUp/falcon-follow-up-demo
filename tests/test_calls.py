@@ -27,7 +27,7 @@ class CallTests(unittest.TestCase):
 
     def client(self, who):
         c = TestClient(self.app)
-        self.assertEqual(c.post('/api/auth/login', json={'email': f'{who}.demo@bgsu.edu', 'password': DEMO_PASSWORD}).status_code, 200)
+        self.assertEqual(c.post('/api/auth/login', json={'email': f'{who}.demo@example.edu', 'password': DEMO_PASSWORD}).status_code, 200)
         return c
 
     def sockets(self, *clients):
@@ -103,7 +103,7 @@ class CallTests(unittest.TestCase):
     def test_group_calls_are_limited_to_six(self):
         coach = self.client('coach')
         for i in range(6):
-            self.accounts.create_user(f'extra{i}@bgsu.edu', 'a-long-password', 'player', None, f'Extra {i}')
+            self.accounts.create_user(f'extra{i}@example.edu', 'a-long-password', 'player', None, f'Extra {i}')
         everyone = [a['id'] for a in self.accounts.accounts() if a['id'] != self.ids['coach']]
         group = coach.post('/api/chat/groups', json={'name': 'Big group', 'member_ids': everyone}).json()
         with self.sockets(coach)[0] as cws:

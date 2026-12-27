@@ -4,7 +4,7 @@ import { test, expect } from '@playwright/test';
 import { signIn } from './helpers.js';
 
 test('Home calendar: compact month and year dropdowns in the header', async ({ page }) => {
-  await signIn(page, 'coach.demo@bgsu.edu');
+  await signIn(page, 'coach.demo@example.edu');
   const card = page.locator('.mini-cal-card');
   await expect(card.locator('[data-mini-day]').first()).toBeVisible();
   const monthBtn = card.locator('[data-dd-open="month"]'), yearBtn = card.locator('[data-dd-open="year"]'), drop = card.locator('[data-dd]');

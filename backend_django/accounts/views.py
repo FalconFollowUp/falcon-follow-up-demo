@@ -20,7 +20,7 @@ from . import demo
 from .permissions import IsCoach
 
 JOIN_TRIES, JOIN_WINDOW = 10, 15 * 60   # wrong invite codes allowed per address, per 15 minutes
-DEMO_ALIAS = {'coach': 'coach.demo@bgsu.edu', 'player': 'jordan.demo@bgsu.edu'}
+DEMO_ALIAS = {'coach': 'coach.demo@example.edu', 'player': 'jordan.demo@example.edu'}
 
 
 def demo_alias(role):

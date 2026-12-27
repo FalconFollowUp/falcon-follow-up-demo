@@ -14,7 +14,7 @@ pytestmark = pytest.mark.django_db(transaction=True)
 
 def coach():
     c = Client()
-    assert c.post('/api/auth/login', json.dumps({'email': 'coach.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json').status_code == 200
+    assert c.post('/api/auth/login', json.dumps({'email': 'coach.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json').status_code == 200
     return c
 
 
@@ -98,7 +98,7 @@ def test_recap_ask_answers_and_the_streamed_brief_on_django():
         pytest.skip('no non-sensitive record for this player in the seeded meeting')
     assert status == 200 and '"mode": "demo"' in body_text and 'event: done' in body_text  # Private mode: built by code
     jordan = Client()
-    jordan.post('/api/auth/login', json.dumps({'email': 'jordan.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
+    jordan.post('/api/auth/login', json.dumps({'email': 'jordan.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
     assert post(jordan, '/api/assistant/message', {'message': 'hi', 'mode': 'demo'}).status_code == 403
 
 
@@ -108,7 +108,7 @@ def test_voice_cleanup_with_private_mode_on_uses_code_only_and_never_calls_aivan
     from django.conf import settings as _settings
     from django.test import Client as _Client
     c = _Client()
-    c.post('/api/auth/login', _json.dumps({'email': 'coach.demo@bgsu.edu', 'password': _settings.DEMO_PASSWORD}), content_type='application/json')
+    c.post('/api/auth/login', _json.dumps({'email': 'coach.demo@example.edu', 'password': _settings.DEMO_PASSWORD}), content_type='application/json')
     with _patch('backend.aivana_notes.clean_transcript', side_effect=AssertionError('no AI call in Private mode')):
         r = c.post('/api/notes/clean-transcript', _json.dumps({'text': 'number ten ran a nice slant', 'mode': 'live'}), content_type='application/json')
     assert r.status_code == 200 and r.json()['origin'] == 'demo'

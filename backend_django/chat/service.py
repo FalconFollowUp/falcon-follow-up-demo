@@ -283,7 +283,7 @@ def reports(me):
             for r in Report.objects.filter(resolved=False, message__chat__members__user__team_id=me.team_id).select_related('message').distinct().order_by('-id')]
 
 
-def seed_demo(emails=('coach.demo@bgsu.edu', 'jordan.demo@bgsu.edu', 'taylor.demo@bgsu.edu')):
+def seed_demo(emails=('coach.demo@example.edu', 'jordan.demo@example.edu', 'taylor.demo@example.edu')):
     """Synthetic demo chats: "Wide Receivers" (coach, Jordan, Taylor) and coach <-> Jordan. Only when there are none."""
     if Chat.objects.exists():
         return 0

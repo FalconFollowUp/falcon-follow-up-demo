@@ -19,7 +19,7 @@ def fastapi_db():
     path = Path(tempfile.mkdtemp()) / 'coach.sqlite3'
     accounts = Accounts(path)
     accounts.seed_demo()
-    accounts.create_user('walk.on@bgsu.edu', 'a-long-password', 'player', 'p09', 'Walk On')
+    accounts.create_user('walk.on@example.edu', 'a-long-password', 'player', 'p09', 'Walk On')
     accounts.set_share('film', '3', 'team', {'p09'})
     accounts.save_note('p09', 'My private plan')
     seed_demo(Chat(accounts), accounts)
@@ -48,7 +48,7 @@ def test_import_moves_accounts_links_shares_notes_and_chats_without_changing_the
     before = hashlib.sha256(source.read_bytes()).hexdigest()
     call_command('import_fastapi_db', source=str(source))
     assert hashlib.sha256(source.read_bytes()).hexdigest() == before  # untouched
-    walk_on = User.objects.get(email_key=email_key('walk.on@bgsu.edu'))
+    walk_on = User.objects.get(email_key=email_key('walk.on@example.edu'))
     assert (walk_on.role, walk_on.player_id, walk_on.name) == ('player', 'p09', 'Walk On')
     assert walk_on.password.startswith('ffscrypt$')
     assert walk_on.check_password('a-long-password')                    # the old password still works...
@@ -58,7 +58,7 @@ def test_import_moves_accounts_links_shares_notes_and_chats_without_changing_the
     from features.models import PlayerNote, Share
     assert Share.shared_with('film', 'p09') == {'3'}
     assert [n.body for n in PlayerNote.objects.filter(player_id='p09')] == ['My private plan']
-    jordan = User.objects.get(email_key=email_key('jordan.demo@bgsu.edu'))
+    jordan = User.objects.get(email_key=email_key('jordan.demo@example.edu'))
     assert jordan.check_password(demo_pw)
     titles = sorted(c['title'] for c in chat_service.chats(jordan))
     assert titles == ['Demo Coach', 'Wide Receivers']
@@ -82,5 +82,5 @@ def test_import_moves_accounts_links_shares_notes_and_chats_without_changing_the
     assert [n['text'] for n in FilmRoom(dj.FILM_DIR).film_notes(player_id='p03')] == ['Imported film note']
     from boards import service as board_service
     assert [b['title'] for b in board_service.list_boards()] == ['Imported board']
-    coach = User.objects.get(email_key=email_key('coach.demo@bgsu.edu'))
+    coach = User.objects.get(email_key=email_key('coach.demo@example.edu'))
     assert chat_service.open_direct(coach, jordan.id)['id'] in {c['id'] for c in chat_service.chats(jordan)}  # same 1-on-1, not a new one

@@ -31,7 +31,7 @@ def client_for(who):
     c = Client()
     if who == 'anon':
         return c
-    email = {'coach': 'coach.demo@bgsu.edu', 'jordan': 'jordan.demo@bgsu.edu', 'taylor': 'taylor.demo@bgsu.edu'}[who]
+    email = {'coach': 'coach.demo@example.edu', 'jordan': 'jordan.demo@example.edu', 'taylor': 'taylor.demo@example.edu'}[who]
     role = 'coach' if who == 'coach' else 'player'
     r = c.post('/api/auth/login', json.dumps({'email': email, 'password': settings.DEMO_PASSWORD, 'role': role}), content_type='application/json')
     assert r.status_code == 200, r.content

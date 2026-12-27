@@ -40,7 +40,7 @@ try:
     aivana._send = stub
     os.environ['AIVANA_API_KEY'] = 'stub-not-a-key'
     c = Client()
-    c.post('/api/auth/login', json.dumps({'email': 'coach.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
+    c.post('/api/auth/login', json.dumps({'email': 'coach.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
     c.patch('/api/settings', json.dumps({'privacy': {'private_mode': False}}), content_type='application/json')
     rows = []
     for cat, q, ctx, _ in ev.CASES:

@@ -274,7 +274,7 @@ def seed_demo(chat, accounts):
         if db.execute('SELECT COUNT(*) FROM chats').fetchone()[0]:
             return 0
     people = {a['email']: a for a in accounts.accounts()}
-    coach, jordan, taylor = (people.get(e) for e in ('coach.demo@bgsu.edu', 'jordan.demo@bgsu.edu', 'taylor.demo@bgsu.edu'))
+    coach, jordan, taylor = (people.get(e) for e in ('coach.demo@example.edu', 'jordan.demo@example.edu', 'taylor.demo@example.edu'))
     if not (coach and jordan and taylor):
         return 0
     group = chat.create_group(coach, 'Wide Receivers', [jordan['id'], taylor['id']])

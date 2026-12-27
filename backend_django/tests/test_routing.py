@@ -15,10 +15,10 @@ def signed_in(who, csrf=False):
     c = Client(enforce_csrf_checks=csrf)
     if csrf:
         c.get('/api/auth/csrf')
-        r = c.post('/api/auth/login', json.dumps({'email': f'{who}.demo@bgsu.edu', 'password': PW}), content_type='application/json',
+        r = c.post('/api/auth/login', json.dumps({'email': f'{who}.demo@example.edu', 'password': PW}), content_type='application/json',
                    HTTP_X_CSRFTOKEN=c.cookies['csrftoken'].value)
     else:
-        r = c.post('/api/auth/login', json.dumps({'email': f'{who}.demo@bgsu.edu', 'password': PW}), content_type='application/json')
+        r = c.post('/api/auth/login', json.dumps({'email': f'{who}.demo@example.edu', 'password': PW}), content_type='application/json')
     assert r.status_code == 200
     return c
 

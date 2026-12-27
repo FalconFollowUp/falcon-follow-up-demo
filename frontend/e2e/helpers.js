@@ -2,8 +2,8 @@
 import { expect } from '@playwright/test';
 
 export const PASSWORD = process.env.E2E_PASSWORD;
-export const COACH = 'coach.demo@bgsu.edu';
-export const PLAYER = 'jordan.demo@bgsu.edu';   // Jordan Ellis (p02)
+export const COACH = 'coach.demo@example.edu';
+export const PLAYER = 'jordan.demo@example.edu';   // Jordan Ellis (p02)
 
 export async function signIn(page, email, role = 'coach') {
   if (!PASSWORD) throw new Error('Set E2E_PASSWORD to the synthetic demo password (see docs/testing.md).');

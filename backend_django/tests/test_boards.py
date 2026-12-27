@@ -46,7 +46,7 @@ def test_invalid_boards_fail_without_writes():
 
 def test_http_create_read_update_conflict_and_coach_only():
     c = Client()
-    c.post('/api/auth/login', json.dumps({'email': 'coach.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
+    c.post('/api/auth/login', json.dumps({'email': 'coach.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
     made = c.post('/api/strategy-boards', json.dumps(sample()), content_type='application/json')
     assert made.status_code == 201
     board = made.json()
@@ -57,7 +57,7 @@ def test_http_create_read_update_conflict_and_coach_only():
     assert c.get('/api/strategy-boards/missing').status_code == 404
     assert c.post('/api/strategy-boards', json.dumps({**sample(), 'mode': 'x'}), content_type='application/json').status_code == 422
     jordan = Client()
-    jordan.post('/api/auth/login', json.dumps({'email': 'jordan.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
+    jordan.post('/api/auth/login', json.dumps({'email': 'jordan.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
     assert jordan.get('/api/strategy-boards').status_code == 403
     c.put(f"/api/team/shares/strategy/{board['id']}", json.dumps({'audience': 'team'}), content_type='application/json')
     assert jordan.get(f"/api/me/strategy/{board['id']}").json()['title'] == 'New'

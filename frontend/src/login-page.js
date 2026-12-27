@@ -38,7 +38,7 @@ export function renderLogin(root, { signup = false, coachOnly = false } = {}) {
         </div>
         <form class="login-form" novalidate>
           <label for="login-email">University email</label>
-          <input id="login-email" name="email" type="email" autocomplete="username" placeholder="name@bgsu.edu" required maxlength="254">
+          <input id="login-email" name="email" type="email" autocomplete="username" placeholder="name@example.edu" required maxlength="254">
           <label for="login-password">Password</label>
           <div class="login-password"><input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Your password" required maxlength="200">
             <button type="button" class="login-eye" aria-label="Show password" aria-pressed="false">${eye(true)}</button></div>

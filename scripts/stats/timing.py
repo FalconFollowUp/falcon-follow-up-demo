@@ -26,7 +26,7 @@ if which == 'fastapi':
     from backend import main, auth
     client = TestClient(main.app)
     client.__enter__()
-    r = client.post('/api/auth/login', json={'email': 'coach.demo@bgsu.edu', 'password': auth.DEMO_PASSWORD, 'role': 'coach'})
+    r = client.post('/api/auth/login', json={'email': 'coach.demo@example.edu', 'password': auth.DEMO_PASSWORD, 'role': 'coach'})
     get = lambda path: client.get(path).status_code
 else:
     db = scratch / 'django.sqlite3'
@@ -40,7 +40,7 @@ else:
     from django.conf import settings
     from django.test import Client
     client = Client()
-    r = client.post('/api/auth/login', json.dumps({'email': 'coach.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
+    r = client.post('/api/auth/login', json.dumps({'email': 'coach.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
     get = lambda path: client.get(path).status_code
 print(which, 'login', r.status_code)
 result = {'framework': which, 'repeats': repeats, 'routes': {}}

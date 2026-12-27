@@ -4,7 +4,7 @@ import { test, expect } from '@playwright/test';
 import { signIn, openView, api } from './helpers.js';
 
 test('Schedule: month and year dropdowns move the calendar at once and keep every view in step', async ({ page }) => {
-  await signIn(page, 'coach.demo@bgsu.edu');
+  await signIn(page, 'coach.demo@example.edu');
   // Picking a month keeps the day of the month, so the event goes on today's day number in March 2027
   // (March has 31 days, so that day always exists).
   const name = `Zqm March walkthrough ${Date.now()}`;

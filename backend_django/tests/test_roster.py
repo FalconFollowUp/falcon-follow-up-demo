@@ -24,7 +24,7 @@ def plain_roster():
 
 def coach():
     c = Client()
-    assert c.post('/api/auth/login', json.dumps({'email': 'coach.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json').status_code == 200
+    assert c.post('/api/auth/login', json.dumps({'email': 'coach.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json').status_code == 200
     return c
 
 
@@ -94,5 +94,5 @@ def test_players_routes_and_coach_only():
                                             'kind': 'game', 'player_ids': [pid]}), content_type='application/json')
     assert film.status_code == 201  # an added player is valid in the Film room too
     jordan = Client()
-    jordan.post('/api/auth/login', json.dumps({'email': 'jordan.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
+    jordan.post('/api/auth/login', json.dumps({'email': 'jordan.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
     assert jordan.get('/api/players').status_code == 403

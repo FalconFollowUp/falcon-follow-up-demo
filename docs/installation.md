@@ -91,9 +91,9 @@ cd frontend && npm ci && npm run dev
 
 | Role | Email | Password |
 |---|---|---|
-| Coach | `coach.demo@bgsu.edu` | `Falcons-Demo-2026` |
-| Player (Jordan Ellis) | `jordan.demo@bgsu.edu` | `Falcons-Demo-2026` |
-| Player (Taylor Hayes) | `taylor.demo@bgsu.edu` | `Falcons-Demo-2026` |
+| Coach | `coach.demo@example.edu` | `Falcons-Demo-2026` |
+| Player (Jordan Ellis) | `jordan.demo@example.edu` | `Falcons-Demo-2026` |
+| Player (Taylor Hayes) | `taylor.demo@example.edu` | `Falcons-Demo-2026` |
 
 These accounts exist only on a local install, for trying the app. The password is public. Don't use them for real data. The online demo creates its own accounts with random passwords instead.
 

@@ -44,7 +44,7 @@ Severity: **High** = could expose or change data it shouldn't; **Medium** = a we
 - **SQL.** The bandit SQL warnings (B608) are column lists built from fixed allow-lists or constant table names. Every value is passed as a parameter.
 - **Files.** Film paths are resolved and must stay inside the film folder. Video range requests are checked. Photos must be PNG or JPEG, under 8 MB. ffmpeg runs with a fixed argument list, never through a shell.
 - **AI calls.** Every Aivana call goes through `open_request`, which refuses when Private mode is on. Names are pseudonymized before sending. The key stays on the server.
-- **Demo password.** The built-in password in `settings.py` only works for the synthetic `*.demo@bgsu.edu` accounts on a local install. The hosted demo creates its own accounts on `demo.example.com` with random passwords.
+- **Demo password.** The built-in password in `settings.py` only works for the synthetic `*.demo@example.edu` accounts on a local install. The hosted demo creates its own accounts on `demo.example.com` with random passwords.
 
 ## Left as is (false positives or style)
 

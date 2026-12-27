@@ -30,14 +30,14 @@ SHARE_KINDS = ('film', 'strategy')
 
 # Demo accounts (synthetic, local only). Their password is in README.md → "Demo accounts".
 DEMO_ACCOUNTS = [
-    {'email': 'coach.demo@bgsu.edu', 'role': 'coach', 'player_id': None, 'name': 'Demo Coach'},
-    {'email': 'jordan.demo@bgsu.edu', 'role': 'player', 'player_id': 'p02', 'name': 'Jordan Ellis'},
-    {'email': 'taylor.demo@bgsu.edu', 'role': 'player', 'player_id': 'p06', 'name': 'Taylor Hayes'},
+    {'email': 'coach.demo@example.edu', 'role': 'coach', 'player_id': None, 'name': 'Demo Coach'},
+    {'email': 'jordan.demo@example.edu', 'role': 'player', 'player_id': 'p02', 'name': 'Jordan Ellis'},
+    {'email': 'taylor.demo@example.edu', 'role': 'player', 'player_id': 'p06', 'name': 'Taylor Hayes'},
 ]
 DEMO_PASSWORD = 'Falcons-Demo-2026'
 # Quick demo sign-in: "demo" / "demo" opens the demo coach or the demo player (Jordan), following the toggle.
 # Only for the synthetic demo on this computer: on only when backend/.env has DEMO_LOGIN=1. Remove it before real use.
-DEMO_ALIAS = {'coach': 'coach.demo@bgsu.edu', 'player': 'jordan.demo@bgsu.edu'}
+DEMO_ALIAS = {'coach': 'coach.demo@example.edu', 'player': 'jordan.demo@example.edu'}
 
 
 def demo_login_enabled():

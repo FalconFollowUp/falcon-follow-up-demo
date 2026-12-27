@@ -26,7 +26,7 @@ def no_demo_chats():
 
 def signed_in(who):
     c = Client()
-    assert c.post('/api/auth/login', json.dumps({'email': f'{who}.demo@bgsu.edu', 'password': PW}), content_type='application/json').status_code == 200
+    assert c.post('/api/auth/login', json.dumps({'email': f'{who}.demo@example.edu', 'password': PW}), content_type='application/json').status_code == 200
     return c
 
 
@@ -172,7 +172,7 @@ def test_no_answer_is_a_missed_call_and_big_groups_cannot_call():
     coach = signed_in('coach')
     direct = post(coach, '/api/chat/direct', {'user_id': ids()['jordan']}).json()
     for i in range(6):
-        User.objects.create_user(f'extra{i}@bgsu.edu', 'a-long-password', 'player', None, f'Extra {i}')
+        User.objects.create_user(f'extra{i}@example.edu', 'a-long-password', 'player', None, f'Extra {i}')
     big = post(coach, '/api/chat/groups', {'name': 'Big', 'member_ids': [u.id for u in User.objects.exclude(role='coach')]}).json()
 
     async def flow():

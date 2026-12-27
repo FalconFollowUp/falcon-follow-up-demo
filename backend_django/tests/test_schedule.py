@@ -16,7 +16,7 @@ pytestmark = pytest.mark.django_db(transaction=True)
 
 def coach():
     c = Client()
-    assert c.post('/api/auth/login', json.dumps({'email': 'coach.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json').status_code == 200
+    assert c.post('/api/auth/login', json.dumps({'email': 'coach.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json').status_code == 200
     return c
 
 
@@ -89,7 +89,7 @@ def test_played_and_development_routes_and_players_cannot_see_the_coach_schedule
     assert c.get(f'/api/players/{pid}/development').json()['games_played'] == {'played': 1, 'of': 1}  # read through the old route code
     assert c.put(f"/api/events/{game['id']}/played", json.dumps({'date': '2026-11-07', 'player_ids': ['zz']}), content_type='application/json').status_code == 422
     jordan = Client()
-    jordan.post('/api/auth/login', json.dumps({'email': 'jordan.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
+    jordan.post('/api/auth/login', json.dumps({'email': 'jordan.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json')
     assert jordan.get('/api/events', {'from': '2026-11-01', 'to': '2026-11-30'}).status_code == 403
     assert jordan.get('/api/me/calendar', {'start': '2026-11-01', 'end': '2026-11-30'}).status_code == 200  # the team calendar, read from the Django models
     titles = [e['title'] for e in jordan.get('/api/me/calendar', {'start': '2026-11-01', 'end': '2026-11-30'}).json()]

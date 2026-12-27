@@ -5,9 +5,9 @@ import hashlib
 from django.contrib.auth.hashers import make_password
 from django.db import migrations
 
-DEMO = [('coach.demo@bgsu.edu', 'coach', None, 'Demo Coach', True),
-        ('jordan.demo@bgsu.edu', 'player', 'p02', 'Jordan Ellis', False),
-        ('taylor.demo@bgsu.edu', 'player', 'p06', 'Taylor Hayes', False)]
+DEMO = [('coach.demo@example.edu', 'coach', None, 'Demo Coach', True),
+        ('jordan.demo@example.edu', 'player', 'p02', 'Jordan Ellis', False),
+        ('taylor.demo@example.edu', 'player', 'p06', 'Taylor Hayes', False)]
 
 
 def seed(apps, schema_editor):

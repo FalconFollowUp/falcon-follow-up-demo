@@ -143,8 +143,7 @@ Focus: make what exists reliable, tested and documented. No large new features.
   is no longer a program standard. Ask Aivana and the preparation brief are told never to grade, rank or compare
   players. Older numbers stay in the database; nothing was deleted.
 - **Repository clean-up (new commit, history unchanged).** Removed the organizers' e-mails and hackathon PDFs
-  (`sources/`), the coding-assistant notes and build prompts (`AGENTS.md`, `AGENTS_SALMA.md`,
-  `docs/build-prompt.md`, `docs/film-room-prompt.md`), and the personal support addresses. The Help page's support
+  (`sources/`) and the personal support addresses. The Help page's support
   address is now set at build time (`VITE_SUPPORT_EMAIL`); with none set, the card is hidden. Team credits unchanged.
 - **$0 budget safeguards.** Hard AI token limits can be set only in the server's environment
   (`AI_HARD_LIMIT_TOKENS`, `AI_DAILY_LIMIT_TOKENS`). They stop calls before anything is sent, cannot be raised from

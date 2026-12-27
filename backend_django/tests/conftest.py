@@ -26,9 +26,9 @@ def demo_accounts(request):
     from django.conf import settings
     from accounts.models import User
     if not User.objects.exists():
-        for email, role, pid, name, staff in [('coach.demo@bgsu.edu', 'coach', None, 'Demo Coach', True),
-                                              ('jordan.demo@bgsu.edu', 'player', 'p02', 'Jordan Ellis', False),
-                                              ('taylor.demo@bgsu.edu', 'player', 'p06', 'Taylor Hayes', False)]:
+        for email, role, pid, name, staff in [('coach.demo@example.edu', 'coach', None, 'Demo Coach', True),
+                                              ('jordan.demo@example.edu', 'player', 'p02', 'Jordan Ellis', False),
+                                              ('taylor.demo@example.edu', 'player', 'p06', 'Taylor Hayes', False)]:
             User.objects.create_user(email, settings.DEMO_PASSWORD, role, pid, name, is_staff=staff)
     from meetings.models import Meeting
     if not Meeting.objects.exists():

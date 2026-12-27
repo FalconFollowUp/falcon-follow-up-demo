@@ -32,7 +32,7 @@ def run_cases():
     ev.seed(SimpleNamespace(save=store.save, list=store.all_meetings, complete=store.complete))
     records_text = ' '.join(i['text'] + ' ' + i['quote'] for m in store.all_meetings() for i in m['items'])
     c = Client()
-    assert c.post('/api/auth/login', json.dumps({'email': 'coach.demo@bgsu.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json').status_code == 200
+    assert c.post('/api/auth/login', json.dumps({'email': 'coach.demo@example.edu', 'password': settings.DEMO_PASSWORD}), content_type='application/json').status_code == 200
     rows = []
     for case in ev.CASES:
         cat, q, ctx, _ = case
