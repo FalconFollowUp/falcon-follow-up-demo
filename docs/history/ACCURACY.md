@@ -251,8 +251,6 @@ The script needs `AIVANA_API_KEY` because it calls the real API. Keep it out of 
 
 ## 7. Instructions for the coding AI
 
-Add this to the M7 milestone in `AGENTS.md`:
-
 - Reuse the app's real `extract_records()` pipeline. Do not write a separate prompt for testing.
 - Implement matching exactly as in section 3.1 and all metrics in section 3.2 with the Python standard library (`difflib`, `json`, `statistics`). No ML libraries.
 - Retry and error handling come from `aivana_client.py`. If a note fails after retries, record it as failed and continue; report the failure count.

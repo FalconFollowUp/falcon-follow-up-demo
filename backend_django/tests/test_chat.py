@@ -219,7 +219,7 @@ def test_members_add_team_members_only_creator_or_coach_removes_and_other_team_i
     assert taylor.delete(f"/api/chat/chats/{group['id']}/members/{who['jordan']}").status_code == 403  # not creator, not coach
     # someone from another team: refused with 403 for add, new group and 1-on-1
     other_team = Team.objects.create(name='Other U')
-    outsider = User.objects.create_user(email='out.sider@other.edu', password='x' * 12, role='player', team=other_team, name='Out Sider')
+    outsider = User.objects.create_user(email='out.sider@example.org', password='x' * 12, role='player', team=other_team, name='Out Sider')
     assert post(taylor, f"/api/chat/chats/{group['id']}/members", {'member_ids': [outsider.id]}).status_code == 403
     assert post(jordan, '/api/chat/groups', {'name': 'Mixed', 'member_ids': [who['taylor'], outsider.id]}).status_code == 403
     assert post(jordan, '/api/chat/direct', {'user_id': outsider.id}).status_code == 403
