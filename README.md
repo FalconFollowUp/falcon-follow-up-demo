@@ -9,8 +9,8 @@ was asked to do, and by when.
 Built for the 2026 BGSU ACM/ACM-W Hackathon (Project A: Coach Meeting Tracker) by team picInfiniti.
 The AI features use the [Aivana](https://aivana.ai) API. **All players, notes and data in this repository are made up.**
 
-> Branches: `public-demo` (this branch) is the Django version described here. The original hackathon submission
-> (FastAPI) is on `main`. See [docs/hackathon.md](docs/hackathon.md).
+> Branches: `main` is the Django version described here. The original hackathon submission (FastAPI) has no branch in
+> this repository. See [docs/hackathon.md](docs/hackathon.md) for how the two versions differ.
 
 ## Links
 
